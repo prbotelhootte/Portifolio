@@ -1,0 +1,23 @@
+[project]
+name = "etl-parquet-s3-glue-athena"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "vbluuiza",email = "luizavieirabelo3008@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas (>=2.3.0,<3.0.0)",
+    "boto3 (>=1.38.38,<2.0.0)",
+    "pyarrow (>=20.0.0,<21.0.0)",
+    "python-dotenv (>=1.1.0,<2.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "etl_parquet_s3_glue_athena", from = "src"}]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
